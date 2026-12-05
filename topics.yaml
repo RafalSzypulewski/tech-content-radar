@@ -16,13 +16,13 @@ keyword_groups:
       Test Architecture, Automation Architecture, Maintainable Tests, Scalable Test Frameworks,
       Test Code Refactoring, Test Code Quality, Programming for Testers]
   - id: test-frameworks
-    weight: 10
-    keywords: [Selenium, Playwright, Cypress, WebdriverIO, Puppeteer, Appium, Robot Framework,
+    weight: 8
+    keywords: [Playwright, Cypress, WebdriverIO, Puppeteer, Appium, Robot Framework,
       TestCafe, Nightwatch.js, Cucumber, SpecFlow, Serenity BDD, JUnit, TestNG, NUnit, xUnit,
       pytest, Vitest, Mocha, Jasmine, RSpec, Karate, Pact, REST Assured, Postman, Newman,
       Katalon, Tricentis Tosca, Ranorex, Squish, Detox, Maestro]
   - id: ai-testing
-    weight: 9
+    weight: 7
     keywords: [AI Testing, AI in Software Testing, AI-Powered Testing, Generative AI Testing,
       LLM Testing, LLM Evaluation, AI Test Automation, Autonomous Testing, Self-Healing Tests,
       AI Test Generation, Test Case Generation, AI QA, Machine Learning Testing, Model Testing,
@@ -68,7 +68,7 @@ keyword_groups:
       Mobile Performance Testing, Mobile Accessibility Testing, BrowserStack App Automate,
       Firebase Test Lab]
   - id: web-testing
-    weight: 8
+    weight: 6
     keywords: [Web Testing, Web Application Testing, Browser Testing, Cross-Browser Testing,
       UI Testing, GUI Testing, Visual Testing, Visual Regression Testing, Accessibility Testing,
       WCAG, ARIA, Responsive Testing, CSS Testing, DOM Testing, Web Components Testing,
@@ -88,9 +88,15 @@ keyword_groups:
       ETL Testing, Big Data Testing, Snowflake Testing, Databricks Testing, Redis Testing,
       MongoDB Testing, PostgreSQL Testing, MySQL Testing, Cloud-Native Testing, Chaos Engineering,
       Resilience Testing, Fault Injection, Gremlin]
-  - id: testing-general   # bare words and Polish terms (matched exactly, no inflection)
+  - id: testing-general   # bare words
     weight: 6
-    keywords: [testing, test, tests, tested, eval, evals, testowanie, testy, automatyzacja]
+    keywords: [testing, test, tests, tested, eval, evals]
+  - id: polish-testing   # matched exactly, no inflection
+    weight: 8
+    keywords: [testowanie, testy, automatyzacja]
+  - id: selenium
+    weight: 5
+    keywords: [Selenium]
   - id: career
     weight: 4
     keywords: [QA Engineer, Software Test Engineer, SDET, Test Automation Engineer, QA Career,
@@ -99,17 +105,20 @@ keyword_groups:
       Testing Workshop, Testing Conference, Testing Community]
   - id: general-ai
     weight: 3
-    keywords: [AI, LLM, LLMs, agent, agents, agentic, AI Agents, Prompt Engineering, Retrieval-Augmented Generation,
+    keywords: [AI, agent, agents, agentic, AI Agents, Prompt Engineering, Retrieval-Augmented Generation,
       sztuczna inteligencja]
+  - id: llm
+    weight: 2
+    keywords: [LLM, LLMs]
   - id: ci-cd-devops
-    weight: 8
+    weight: 5
     requires_anchor: true
     keywords: [CI/CD, Continuous Integration, Continuous Delivery, Continuous Deployment, DevOps,
       DevSecOps, Jenkins, GitHub Actions, GitLab CI, Azure DevOps, CircleCI, TeamCity, Bamboo,
       Build Pipelines, Pipeline Automation, Docker, Kubernetes, Infrastructure as Code, Terraform,
       Ansible]
   - id: languages
-    weight: 6
+    weight: 3
     requires_anchor: true
     keywords: [Java, JavaScript, TypeScript, Python, C#, C++, Kotlin, Swift, Ruby, Golang, Rust,
       PHP, Bash, SQL, Groovy, Object-Oriented Programming, Functional Programming,
